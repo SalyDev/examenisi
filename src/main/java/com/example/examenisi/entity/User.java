@@ -1,11 +1,14 @@
 package com.example.examenisi.entity;
+import jakarta.persistence.UniqueConstraint;
 
 import jakarta.persistence.*;
 import lombok.Data;
 
 @Data
 @Entity
-@Table(name = "users")
+@Table(name = "users", uniqueConstraints = {
+    @UniqueConstraint(columnNames = "email")
+})
 public class User {
 
     @Id
