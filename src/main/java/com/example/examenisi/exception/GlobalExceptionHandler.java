@@ -93,4 +93,5 @@ public class GlobalExceptionHandler {
         ErrorResponse body = new ErrorResponse(400, "Données invalides", errors);
         return ResponseEntity.badRequest().body(body);
     }
+
 }
